@@ -3,4 +3,4 @@ Telegram-бот на Python, который помогает подбирать 
 - [Database](https://github.com/niiikkto/tBot/wiki/Database) - База данных
 - [Job of the bot](https://github.com/niiikkto/tBot/wiki/Job-of-the-bot) - Основная работа бота
 - [Tests](https://github.com/niiikkto/tBot/wiki/Tests) - Ручные тесты
-- [Guide bot](https://github.com/niiikkto/tBot/wiki/Guide-bot)
+- [Guide bot](https://github.com/niiikkto/tBot/wiki/Guide-bot) - Гайд главного файла программы
