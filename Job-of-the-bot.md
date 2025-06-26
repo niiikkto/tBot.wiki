@@ -62,7 +62,7 @@
 - Язык: Python 
 - Библиотеки: pyTelegramBotAPI, requests, python-dotenv, sqlite3
 - Хранение данных: SQLite
-- Внешний API: OpenRouter (AI для генерации рекомендаций)
+- Внешний API: OpenRouter
 
 ---
 
